@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Juego Go/No-Go</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styleGono.css" />
+</head>
+<body class="bg-light text-center">
+  <main class="container py-4">
+
+    <div id="encabezado">
+      <h1>Juego Go/No-Go</h1>
+      <button id="start" class="btn btn-custom" class="mt-4">Iniciar</button>
+    </div>
+
+    <!-- Pantalla de introducción de etapa -->
+    <div id="stage-intro" class="d-none">
+      <h2 id="stage-title" class="mb-2"></h2>
+      <p id="stage-instructions" class="mb-2"></p>
+      <p id="stage-progress" class="text-secondary"></p>
+      <button id="begin-stage" class="btn btn-custom mt-2">Comenzar Etapa</button>
+    </div>
+
+    <!-- Estímulo -->
+    <div id="stimulus" class="mt-4"></div>
+
+    <!-- Resultados -->
+    <div id="results" class="mt-4"></div>
+
+    <!-- Controles -->
+    <div>
+
+      <!-- Sección Palabras -->
+      <div id="section-si-no-otro" class="d-none d-flex justify-content-center gap-3 mt-3">
+        <button id="si" class="btn btn-custom">SÍ</button>
+        <button id="no" class="btn btn-custom">NO</button>
+        <button id="otro" class="btn btn-custom">OTRO</button>
+      </div>
+
+      <!-- Sección Colores -->
+      <div id="section-colores" class="d-none d-flex justify-content-center gap-3 mt-3">
+        <button id="rojo" class="btn btn-custom">Rojo</button>
+        <button id="azul" class="btn btn-custom">Azul</button>
+        <button id="otro-color" class="btn btn-custom">Otro</button>
+      </div>
+
+      <!-- Sección Signos -->
+      <div id="section-signals" class="d-none d-flex justify-content-center gap-3 mt-3">
+        <button id="xl" class="btn btn-custom">&gt;</button>
+        <button id="l" class="btn btn-custom">/</button>
+        <button id="xx" class="btn btn-custom">x</button>
+        <button id="otro-signo" class="btn btn-custom">Otro</button>
+      </div>
+
+      <!-- Botón siguiente etapa -->
+      <button id="next-stage" class="btn btn-custom d-none mt-3"></button>
+    </div>
+  </main>
+
+  <script src="go-no-go.js"></script>
+</body>
+</html>
